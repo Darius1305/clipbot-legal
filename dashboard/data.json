@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:43:33+00:00",
+ "updated": "2026-12-20T15:13:34+00:00",
  "timezone": "Europe/Berlin",
  "youtube_stats": true,
  "tiktok_note": "Buffer liefert TikTok-Zahlen nur alle paar Stunden",
@@ -1240,20 +1240,6 @@
    ],
    "snapshots": [
     {
-     "ts": "2026-12-09T16:13+00:00",
-     "platform": "tiktok",
-     "views": 6,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "ts": "2026-12-09T16:13+00:00",
-     "platform": "youtube",
-     "views": 0,
-     "likes": 0,
-     "comments": 0
-    },
-    {
      "ts": "2026-12-09T16:43+00:00",
      "platform": "tiktok",
      "views": 6,
@@ -5434,6 +5420,20 @@
     },
     {
      "ts": "2026-12-20T14:43+00:00",
+     "platform": "youtube",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "ts": "2026-12-20T15:13+00:00",
+     "platform": "tiktok",
+     "views": 6,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "ts": "2026-12-20T15:13+00:00",
      "platform": "youtube",
      "views": 0,
      "likes": 0,
